@@ -1,0 +1,499 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-archivo), system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+
+  --color-rc-bg: #0d0d0d;
+  --color-rc-ink: #ffffff;
+  --color-rc-text: #e5e8eb;
+  --color-rc-muted: #bfc7ce;
+  --color-rc-accent: #619ac3;
+  --color-rc-accent-deep: #4a8db7;
+  --color-rc-line: #bfc7ce47;
+  --color-rc-surface: #bfc7ce0f;
+}
+
+:root {
+  color-scheme: dark;
+  --background: #0d0d0d;
+  --foreground: #e5e8eb;
+  --primary: #619ac3;
+  --primary-foreground: #0d0d0d;
+  --border: #bfc7ce47;
+  --radius: 0.5rem;
+}
+
+html {
+  font-family: var(--font-archivo), system-ui, sans-serif;
+  background-color: #0d0d0d;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-size: 1rem;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+@media (min-width: 48rem) {
+  body {
+    font-size: 1.0625rem;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
+
+::selection {
+  background-color: #619ac357;
+  color: #ffffff;
+}
+
+.site-gutter {
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 40rem) {
+  .site-gutter {
+    padding-inline: 7vw;
+  }
+}
+
+.type-display {
+  font-size: clamp(2.25rem, 6vw, 5.5rem);
+  font-weight: 800;
+  font-stretch: 125%;
+  line-height: 1;
+}
+
+.type-section {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 800;
+  font-stretch: 118%;
+  line-height: 1.1;
+}
+
+.type-ui {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  font-stretch: 102%;
+}
+
+.text-link {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: 0.375rem;
+  color: var(--color-rc-ink);
+  text-decoration-line: underline;
+  text-decoration-color: var(--color-rc-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+  transition: color 150ms cubic-bezier(0.22, 1, 0.36, 1),
+    text-decoration-color 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.text-link:hover {
+  text-decoration-color: var(--color-rc-ink);
+}
+
+.field-poster {
+  background-color: #0d0d0d;
+  background-image: linear-gradient(90deg, #0d0d0d 0 4px, transparent 4px),
+    linear-gradient(#0d0d0d 0 4px, transparent 4px),
+    radial-gradient(circle, #619ac3bf 1.2px, transparent 1.6px);
+  background-size: 22px 22px, 22px 22px, 4.5px 4.5px;
+}
+
+.field-host-fade {
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    #0d0d0d calc(100% - 10rem),
+    transparent
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    #0d0d0d calc(100% - 10rem),
+    transparent
+  );
+}
+
+.field-hero-mask {
+  -webkit-mask-image: radial-gradient(
+      52% 42% at 72% 24%,
+      #0d0d0dcc 0%,
+      transparent 74%
+    ),
+    radial-gradient(
+      34% 26% at 16% 86%,
+      #0d0d0d80 0%,
+      transparent 72%
+    );
+  mask-image: radial-gradient(
+      52% 42% at 72% 24%,
+      #0d0d0dcc 0%,
+      transparent 74%
+    ),
+    radial-gradient(
+      34% 26% at 16% 86%,
+      #0d0d0d80 0%,
+      transparent 72%
+    );
+}
+
+@media (min-width: 40rem) {
+  .field-hero-mask {
+    -webkit-mask-image: radial-gradient(
+        34% 46% at 74% 42%,
+        #0d0d0d 0%,
+        #0d0d0dcc 40%,
+        transparent 74%
+      ),
+      radial-gradient(
+        22% 28% at 16% 80%,
+        #0d0d0db3 0%,
+        transparent 70%
+      ),
+      radial-gradient(
+        26% 22% at 44% 12%,
+        #0d0d0d99 0%,
+        transparent 70%
+      ),
+      radial-gradient(
+        20% 26% at 90% 88%,
+        #0d0d0db3 0%,
+        transparent 70%
+      ),
+      radial-gradient(
+        18% 20% at 6% 30%,
+        #0d0d0d80 0%,
+        transparent 70%
+      );
+    mask-image: radial-gradient(
+        34% 46% at 74% 42%,
+        #0d0d0d 0%,
+        #0d0d0dcc 40%,
+        transparent 74%
+      ),
+      radial-gradient(
+        22% 28% at 16% 80%,
+        #0d0d0db3 0%,
+        transparent 70%
+      ),
+      radial-gradient(
+        26% 22% at 44% 12%,
+        #0d0d0d99 0%,
+        transparent 70%
+      ),
+      radial-gradient(
+        20% 26% at 90% 88%,
+        #0d0d0db3 0%,
+        transparent 70%
+      ),
+      radial-gradient(
+        18% 20% at 6% 30%,
+        #0d0d0d80 0%,
+        transparent 70%
+      );
+  }
+}
+
+.field-footer-mask {
+  -webkit-mask-image: radial-gradient(
+    60% 90% at 15% 30%,
+    #0d0d0d,
+    transparent 75%
+  );
+  mask-image: radial-gradient(
+    60% 90% at 15% 30%,
+    #0d0d0d,
+    transparent 75%
+  );
+}
+
+.field-ambient-right-mask {
+  -webkit-mask-image: radial-gradient(
+    44% 58% at 92% 26%,
+    #0d0d0d 0%,
+    #0d0d0d8c 42%,
+    transparent 76%
+  );
+  mask-image: radial-gradient(
+    44% 58% at 92% 26%,
+    #0d0d0d 0%,
+    #0d0d0d8c 42%,
+    transparent 76%
+  );
+}
+
+.field-ambient-left-mask {
+  -webkit-mask-image: radial-gradient(
+    44% 58% at 8% 34%,
+    #0d0d0d 0%,
+    #0d0d0d8c 42%,
+    transparent 76%
+  );
+  mask-image: radial-gradient(
+    44% 58% at 8% 34%,
+    #0d0d0d 0%,
+    #0d0d0d8c 42%,
+    transparent 76%
+  );
+}
+
+.field-spotlight-scrim {
+  background: linear-gradient(
+    to bottom,
+    rgba(13, 13, 13, 0) 0%,
+    rgba(13, 13, 13, 0.56) 18%,
+    rgba(13, 13, 13, 0.62) 78%,
+    rgba(13, 13, 13, 0) 100%
+  );
+}
+
+@media (min-width: 44rem) {
+  .field-spotlight-scrim {
+    background: radial-gradient(
+      closest-side at 28% 48%,
+      rgba(13, 13, 13, 0.78) 0%,
+      rgba(13, 13, 13, 0.58) 52%,
+      rgba(13, 13, 13, 0.24) 78%,
+      rgba(13, 13, 13, 0) 100%
+    );
+  }
+}
+
+@keyframes field-pulse {
+  0%,
+  100% {
+    opacity: 0.58;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.field-hero-pulse {
+  opacity: 0.66;
+  animation: field-pulse 9s ease-in-out infinite;
+}
+
+@keyframes field-scan-drift {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 0 88px;
+  }
+}
+
+.field-scanline-layer {
+  opacity: 0.32;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0 3px,
+    rgba(97, 154, 195, 0.08) 3px 4px
+  );
+  background-size: 100% 44px;
+  animation: field-scan-drift 16s linear infinite;
+}
+
+.member-card {
+  background: linear-gradient(
+      var(--card-angle, 145deg),
+      #4a8db74d,
+      #0d0d0d00 65%
+    ),
+    var(--color-rc-surface);
+  border: 1px solid #bfc7ce29;
+  border-radius: 18px;
+  transition: border-color 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.member-card:hover,
+.member-card[data-open="true"] {
+  border-color: var(--color-rc-accent);
+}
+
+.split-flap {
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  font-stretch: 100%;
+  line-height: 1;
+  display: inline-flex;
+  gap: 0.03em;
+}
+
+.accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.accordion-panel[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.accordion-inner {
+  overflow: hidden;
+}
+
+@keyframes pc-holo-bg {
+  0% {
+    background-position: 0 var(--background-y, 50%), 0 0, center;
+  }
+  50% {
+    background-position: 0 calc(var(--background-y, 50%) + 60%), 12% 12%, center;
+  }
+  100% {
+    background-position: 0 var(--background-y, 50%), 0 0, center;
+  }
+}
+
+.pc-holo-layer {
+  animation: pc-holo-bg 18s linear infinite;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes encoder-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.encoder-ring-slow {
+  animation: encoder-spin 56s linear infinite;
+  transform-origin: center;
+}
+
+/* #6 Calm hardware telemetry status LED pulse */
+@keyframes telemetry-breathe {
+  0%, 100% {
+    opacity: 0.45;
+    box-shadow: 0 0 0 0 rgba(97, 154, 195, 0.38);
+  }
+  50% {
+    opacity: 1;
+    box-shadow: 0 0 0 5px rgba(97, 154, 195, 0);
+  }
+}
+
+.telemetry-led {
+  animation: telemetry-breathe 3s ease-in-out infinite;
+}
+
+/* #3 Machined-edge cursor glow (zero React re-renders) */
+.glow-card {
+  --mx: 50%;
+  --my: 50%;
+  --glow-o: 0;
+}
+
+.glow-card-surface {
+  background: radial-gradient(
+    260px circle at var(--mx) var(--my),
+    rgba(97, 154, 195, 0.09),
+    transparent 65%
+  );
+  opacity: var(--glow-o);
+  transition: opacity 220ms ease-out;
+}
+
+.glow-card-border {
+  padding: 1px;
+  background: radial-gradient(
+    180px circle at var(--mx) var(--my),
+    rgba(97, 154, 195, 0.72),
+    transparent 68%
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  opacity: var(--glow-o);
+  transition: opacity 220ms ease-out;
+}
+
+/* #5 Subtle radar ping ripple when timeline rover reaches a year node */
+@keyframes node-ping {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+.timeline-node-ping {
+  animation: node-ping 900ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Signal flow dash animation for Department System Map active edges */
+@keyframes signal-flow {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.signal-edge-active {
+  animation: signal-flow 1.2s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pc-holo-layer,
+  .encoder-ring-slow,
+  .telemetry-led,
+  .timeline-node-ping,
+  .signal-edge-active,
+  .field-hero-pulse,
+  .field-scanline-layer {
+    animation: none !important;
+  }
+  .field-scanline-layer {
+    opacity: 0 !important;
+  }
+  .glow-card-surface,
+  .glow-card-border {
+    display: none !important;
+  }
+  .accordion-panel,
+  .member-card {
+    transition: none !important;
+  }
+}

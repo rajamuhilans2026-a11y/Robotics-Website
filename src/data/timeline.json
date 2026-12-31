@@ -1,0 +1,175 @@
+{
+  "eras": [
+    {
+      "id": "earlier",
+      "year": "Earlier",
+      "label": "Earlier highlight",
+      "headline": "Make-a-thon on 3D Printing in Robotics",
+      "summary": "An earlier club event exploring 3D printing applications in robotics.",
+      "eventCount": 1,
+      "countLabel": "Earlier event",
+      "highlights": [
+        {
+          "title": "Make-a-thon on 3D Printing in Robotics",
+          "href": "https://rcvitc.in/events/make-a-thon-3d-printing"
+        }
+      ]
+    },
+    {
+      "id": "2023",
+      "year": "2023",
+      "label": "Arduino onboarding",
+      "headline": "RevUp Arduino series",
+      "summary": "Two hands-on RevUp Arduino sessions introducing beginners to first circuits, sensors, and displays.",
+      "eventCount": 2,
+      "countLabel": "2023",
+      "highlights": [
+        {
+          "title": "RevUp: Arduino Level 0",
+          "date": "28 and 30 August 2023",
+          "href": "https://rcvitc.in/events/arduino-level-0"
+        },
+        {
+          "title": "RevUp: Arduino Level 1",
+          "date": "20, 21, 25 and 26 September 2023",
+          "href": "https://rcvitc.in/events/revup-arduino-level-1-2023"
+        }
+      ]
+    },
+    {
+      "id": "2024",
+      "year": "2024",
+      "label": "Expanding domains",
+      "headline": "Workshops across hardware, software & competitions",
+      "summary": "Workshops and events spanning Arduino, drones, RC builds, maze solving, web development, game development, and robo soccer.",
+      "eventCount": 11,
+      "countLabel": "2024",
+      "highlights": [
+        {
+          "title": "RevUp: Arduino Level 1 & Level 2",
+          "date": "August – September 2024",
+          "href": "https://rcvitc.in/events/revup-arduino-level-1-2024"
+        },
+        {
+          "title": "Formula Fiery",
+          "date": "29 September 2024",
+          "href": "https://rcvitc.in/events/formula-fiery"
+        },
+        {
+          "title": "Pitch-a-thon",
+          "date": "1 and 2 October 2024",
+          "href": "https://rcvitc.in/events/pitch-a-thon"
+        },
+        {
+          "title": "Drone Power Electronics & Drone Workshop",
+          "date": "November 2024",
+          "href": "https://rcvitc.in/events/drone-power-electronics-workshop"
+        },
+        {
+          "title": "Line Follower & Maze Solver Workshop",
+          "date": "26 December 2024",
+          "href": "https://rcvitc.in/events/line-follower-maze-solver-workshop"
+        },
+        {
+          "title": "Web Dev & Game Dev Workshops",
+          "date": "23 – 28 December 2024",
+          "href": "https://rcvitc.in/events/web-development-workshop"
+        }
+      ]
+    },
+    {
+      "id": "2025",
+      "year": "2025",
+      "label": "Industry & hardware depth",
+      "headline": "Expos, PCB design, soldering & partner events",
+      "summary": "Competitions, hardware workshops, and project expos featuring PixelBotix, Intrino, and Jet Aerospace.",
+      "eventCount": 13,
+      "countLabel": "2025",
+      "highlights": [
+        {
+          "title": "ROBOTICA'25",
+          "date": "7 and 8 February 2025",
+          "href": "https://rcvitc.in/events/robotica-25"
+        },
+        {
+          "title": "CodeVolt '25",
+          "date": "3 and 4 March 2025",
+          "href": "https://rcvitc.in/events/codevolt-25"
+        },
+        {
+          "title": "ROC Expo '25",
+          "date": "18 July 2025",
+          "href": "https://rcvitc.in/events/roc-expo-25"
+        },
+        {
+          "title": "Legacy Talks: System Design",
+          "date": "6 August 2025",
+          "href": "https://rcvitc.in/events/legacy-talks-system-design"
+        },
+        {
+          "title": "PCB Designing & Soldering Workshops",
+          "date": "September – October 2025",
+          "href": "https://rcvitc.in/events/pcb-designing-workshop"
+        },
+        {
+          "title": "ServoCore",
+          "date": "28 and 29 October 2025",
+          "href": "https://rcvitc.in/events/servocore"
+        },
+        {
+          "title": "Robotics Project Expo (PixelBotix, Intrino & Jet Aerospace)",
+          "date": "3 partner events",
+          "href": "https://rcvitc.in/events/pixelbotix-project-expo"
+        }
+      ]
+    },
+    {
+      "id": "2026",
+      "year": "2026",
+      "label": "Flagship scale",
+      "headline": "TechnoVIT, RIACT & wireless robotics",
+      "summary": "TechnoVIT robotics competitions and special events, RIACT, Formulathon, HAVOQ, OK & RoboFair with Girl Up, and RevUp Level 2.",
+      "eventCount": 14,
+      "countLabel": "2026",
+      "highlights": [
+        {
+          "title": "Robotica 2026",
+          "date": "30 and 31 January 2026",
+          "href": "https://rcvitc.in/events/robotica-2026"
+        },
+        {
+          "title": "RIACT 2026",
+          "date": "5 to 7 February 2026",
+          "href": "https://rcvitc.in/events/riact-2026"
+        },
+        {
+          "title": "Formulathon",
+          "date": "23 and 24 February 2026",
+          "href": "https://rcvitc.in/events/formulathon"
+        },
+        {
+          "title": "HAVOQ",
+          "date": "27 February 2026",
+          "href": "https://rcvitc.in/events/havoq"
+        },
+        {
+          "title": "OK & RoboFair (with Girl Up)",
+          "date": "31 August to 4 September 2026",
+          "href": "https://rcvitc.in/events/ok-robofair-26"
+        },
+        {
+          "title": "RevUp: Arduino Level 2",
+          "date": "September 2026",
+          "note": "Wireless robotics: Bluetooth control and phone apps",
+          "href": "https://rcvitc.in/events/revup-level-2"
+        },
+        {
+          "title": "TechnoVIT '26 Special Events & 5 Core Competitions",
+          "date": "3 to 6 September 2026",
+          "note": "Line Follower, Obstacle Race, Robo Race, Robo Soccer, Robo Sumo",
+          "href": "https://rcvitc.in/events/technovit-26-special-events"
+        }
+      ]
+    }
+  ]
+}

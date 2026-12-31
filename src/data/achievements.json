@@ -1,0 +1,51 @@
+{
+  "stats": [
+    {
+      "id": "members",
+      "value": 175,
+      "suffix": "+",
+      "label": "Members",
+      "detail": "Across the Robotics Club community"
+    },
+    {
+      "id": "completed",
+      "value": 75,
+      "suffix": "+",
+      "label": "Projects completed",
+      "detail": "Delivered by club teams"
+    },
+    {
+      "id": "in-progress",
+      "value": 15,
+      "suffix": "+",
+      "label": "Projects in progress",
+      "detail": "Currently being built"
+    }
+  ],
+  "competitions": [
+    "TechnoVIT '26 — Line Follower",
+    "Obstacle Race",
+    "Robo Race",
+    "Robo Soccer",
+    "Robo Sumo",
+    "Robotica 2025 & 2026",
+    "RIACT 2026",
+    "Formulathon",
+    "HAVOQ",
+    "CodeVolt '25"
+  ],
+  "partners": [
+    {
+      "name": "PixelBotix",
+      "href": "https://www.pixelbotix.com/",
+      "logoUrl": "https://ik.imagekit.io/rcvitc/rcweb/partners/pixelbotix.png"
+    },
+    {
+      "name": "Intrino",
+      "href": "https://in.linkedin.com/company/intrino-robotics-technologies-pvt-ltd"
+    },
+    {
+      "name": "Jet Aerospace"
+    }
+  ]
+}

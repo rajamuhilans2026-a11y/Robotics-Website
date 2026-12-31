@@ -1,0 +1,64 @@
+{
+  "departments": [
+    {
+      "id": "projects",
+      "index": "01",
+      "name": "Projects",
+      "leadCount": 4,
+      "roles": ["Projects Head", "Technical Head", "Projects Lead (2)"],
+      "tagline": "Hands-on robotics builds and technical projects.",
+      "teamHref": "https://rcvitc.in/team#core-team",
+      "cardAngle": "145deg"
+    },
+    {
+      "id": "webdev",
+      "index": "02",
+      "name": "Web Dev",
+      "leadCount": 1,
+      "roles": ["Web Dev Lead"],
+      "tagline": "Maintains the club’s website and digital presence.",
+      "teamHref": "https://rcvitc.in/team#core-team",
+      "cardAngle": "155deg"
+    },
+    {
+      "id": "teaching",
+      "index": "03",
+      "name": "Teaching",
+      "leadCount": 1,
+      "roles": ["Teaching Lead"],
+      "tagline": "Leads beginner-friendly workshops and learning sessions.",
+      "teamHref": "https://rcvitc.in/team#core-team",
+      "cardAngle": "165deg"
+    },
+    {
+      "id": "media",
+      "index": "04",
+      "name": "Design",
+      "leadCount": 2,
+      "roles": ["Design / Creative Head", "Design Lead"],
+      "tagline": "Shapes the club’s visual identity and event media.",
+      "teamHref": "https://rcvitc.in/team#core-team",
+      "cardAngle": "140deg"
+    },
+    {
+      "id": "operations",
+      "index": "05",
+      "name": "Operations & Outreach",
+      "leadCount": 5,
+      "roles": ["Management Head", "Outreach Head", "Operations Lead (2)", "Outreach Lead"],
+      "tagline": "Coordinates club operations, events, and outreach.",
+      "teamHref": "https://rcvitc.in/team#core-team",
+      "cardAngle": "160deg"
+    },
+    {
+      "id": "marketing",
+      "index": "06",
+      "name": "Social Media & Marketing",
+      "leadCount": 2,
+      "roles": ["Publicity Head", "Social Media and Marketing Lead"],
+      "tagline": "Manages club announcements, social media, and publicity.",
+      "teamHref": "https://rcvitc.in/team#core-team",
+      "cardAngle": "150deg"
+    }
+  ]
+}
