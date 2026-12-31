@@ -60,10 +60,3 @@ npm.cmd run start
 
 Open [http://localhost:3000/about](http://localhost:3000/about) or [http://localhost:3000](http://localhost:3000).
 
-## Items to Verify With Club Leadership
-1. **Founding year & early origin story** (`src/data/timeline.json`) — not published on `rcvitc.in`.
-2. **Earliest event year** (`src/data/timeline.json`) — *Make-a-thon on 3D Printing in Robotics* is undated on `/events`.
-3. **5 vs 6 Departments** (`src/data/departments.json`) — `/` displays **`5` Departments**, while `/team` lists **6** Core divisions.
-4. **Department responsibilities & tools** — confirm exact bullets with club leads.
-5. **Awards & competition wins** (`src/data/achievements.json`) — confirm official podium/win totals.
-6. **Recruitment schedule & lab location** — confirm semester intake dates and room/building name.
